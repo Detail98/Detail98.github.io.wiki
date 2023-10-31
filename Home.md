@@ -1,17 +1,5 @@
 Welcome to the Detail98.github.io wiki!
- <br><br>
-    <div class="container">
-        <div class="row">
-            <div class="instructions">
-                <h1 class="text-center">Instructions</h1>
-                <p>
-                    Make a calendar app. The calendar should display all the dates for the current month. The calendar app should also be able to mark appointments. The app must have the following functionality:
-
-                    <ul>
-                        <li>Any appointment can be made for the current day or for a future date.</li>
-                        <li>No two appointments should overlap. If an appointment already exists for a day, a warning should be shown.</li>
-                        <li>Appointments can be edited and deleted.</li>
-                    </ul>
+            </ul>
                 </p>
             </div>
         </div>
